@@ -4,6 +4,8 @@
 
 من الهايبرفايزر إلى الواجهة.
 
+[**Portfolio**](https://abdullahmalki93.github.io) · [**CV**](https://abdullahmalki93.github.io/resume.html)
+
 ---
 
 ## Work
@@ -20,8 +22,8 @@
 
 ## Published
 
-- **[mosaic-piano](https://github.com/abdullahmalki93-arch/mosaic-piano)** — Python + pygame, MIT
-- **[apex-arena](https://github.com/abdullahmalki93-arch/apex-arena)** — Three.js, no build step, MIT
+- **[mosaic-piano](https://github.com/abdullahmalki93/mosaic-piano)** — Python + pygame, MIT
+- **[apex-arena](https://github.com/abdullahmalki93/apex-arena)** — Three.js, no build step, MIT · [play](https://abdullahmalki93.github.io/apex-arena/)
 
 ## Stack
 
